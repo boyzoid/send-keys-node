@@ -11,7 +11,7 @@ npm install
 npm start
 ```
 
-Open <http://localhost:3000>. The server listens on `127.0.0.1` only. The browser must run on the same Mac.
+Open <http://localhost:3030>. The server listens on `127.0.0.1` only. The browser must run on the same Mac.
 
 macOS may prompt you to allow the terminal or Node process to control other apps. If a command fails, check **System Settings → Privacy & Security → Accessibility** and **Automation**. Grant access only to the process you use to start this app.
 
